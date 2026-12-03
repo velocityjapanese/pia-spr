@@ -946,5 +946,42 @@
       }
     ],
     "timestamp": "2026-12-02T05:24:26.211206+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261203_093053.mp4",
+    "youtube_id": "aF2mt9YeSIQ",
+    "youtube_url": "https://youtu.be/aF2mt9YeSIQ",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Meditation upon the Distant Shore · Original Cinematic Piano (1080p HD)",
+    "piece_title": "Meditation upon the Distant Shore",
+    "seed": 418875330,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Drift"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-03T09:51:36.157807+00:00"
   }
 ]
