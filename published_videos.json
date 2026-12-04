@@ -983,5 +983,42 @@
       }
     ],
     "timestamp": "2026-12-03T09:51:36.157807+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261204_162913.mp4",
+    "youtube_id": "qPS-qrfkEBo",
+    "youtube_url": "https://youtu.be/qPS-qrfkEBo",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Prelude upon the Pale Horizon · Original Cinematic Piano",
+    "piece_title": "Prelude upon the Pale Horizon",
+    "seed": 824028345,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-04T16:49:47.780954+00:00"
   }
 ]
