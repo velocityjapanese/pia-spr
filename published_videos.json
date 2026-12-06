@@ -1057,5 +1057,42 @@
       }
     ],
     "timestamp": "2026-12-05T16:55:22.018487+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261206_163832.mp4",
+    "youtube_id": "nXXUN_dfMT0",
+    "youtube_url": "https://youtu.be/nXXUN_dfMT0",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Etude upon the Quiet Dawn · Original Cinematic Piano",
+    "piece_title": "Etude upon the Quiet Dawn",
+    "seed": 1728653149,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Tide"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-06T16:51:13.853458+00:00"
   }
 ]
