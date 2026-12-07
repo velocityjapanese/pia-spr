@@ -1094,5 +1094,42 @@
       }
     ],
     "timestamp": "2026-12-06T16:51:13.853458+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261207_210427.mp4",
+    "youtube_id": "22fHmmPkriY",
+    "youtube_url": "https://youtu.be/22fHmmPkriY",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Romanza upon the Fading Light · Original Cinematic Piano",
+    "piece_title": "Romanza upon the Fading Light",
+    "seed": 505591195,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Return"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Snowfall"
+      }
+    ],
+    "timestamp": "2026-12-07T21:25:19.845018+00:00"
   }
 ]
