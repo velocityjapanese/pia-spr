@@ -1131,5 +1131,42 @@
       }
     ],
     "timestamp": "2026-12-07T21:25:19.845018+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261208_195013.mp4",
+    "youtube_id": "mAIHq_CKZg8",
+    "youtube_url": "https://youtu.be/mAIHq_CKZg8",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Solace beyond the Pale Horizon · Original Cinematic Piano",
+    "piece_title": "Solace beyond the Pale Horizon",
+    "seed": 218162702,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Awakening"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Radiance"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Snowfall"
+      }
+    ],
+    "timestamp": "2026-12-08T20:07:09.519606+00:00"
   }
 ]
