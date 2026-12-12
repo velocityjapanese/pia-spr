@@ -1242,5 +1242,42 @@
       }
     ],
     "timestamp": "2026-12-11T01:08:07.518893+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261212_005326.mp4",
+    "youtube_id": "Hxq8TP-CEVo",
+    "youtube_url": "https://youtu.be/Hxq8TP-CEVo",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Etude in the Northern Lights · Original Cinematic Piano",
+    "piece_title": "Etude in the Northern Lights",
+    "seed": 1930374849,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Tide"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Drift"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-12T01:05:00.827445+00:00"
   }
 ]
