@@ -1501,5 +1501,42 @@
       }
     ],
     "timestamp": "2026-12-17T14:58:07.023129+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261218_142831.mp4",
+    "youtube_id": "dV5mdVI4ybY",
+    "youtube_url": "https://youtu.be/dV5mdVI4ybY",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Etude for the Quiet Harbor · Original Cinematic Piano (1080p HD)",
+    "piece_title": "Etude for the Quiet Harbor",
+    "seed": 1440144149,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Radiance"
+      }
+    ],
+    "timestamp": "2026-12-18T14:41:20.479943+00:00"
   }
 ]
