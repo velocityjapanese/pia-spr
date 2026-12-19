@@ -1538,5 +1538,42 @@
       }
     ],
     "timestamp": "2026-12-18T14:41:20.479943+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261219_134010.mp4",
+    "youtube_id": "7VZhWCeV3B4",
+    "youtube_url": "https://youtu.be/7VZhWCeV3B4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Solace for the Crystal Tide · Original Cinematic Piano",
+    "piece_title": "Solace for the Crystal Tide",
+    "seed": 1474898174,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Awakening"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-19T13:56:57.165238+00:00"
   }
 ]
