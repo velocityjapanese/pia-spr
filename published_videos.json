@@ -1612,5 +1612,42 @@
       }
     ],
     "timestamp": "2026-12-20T14:08:19.756625+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261221_171934.mp4",
+    "youtube_id": "_8fnlqBhu6o",
+    "youtube_url": "https://youtu.be/_8fnlqBhu6o",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Reverie upon the Amber Rain · Original Cinematic Piano",
+    "piece_title": "Reverie upon the Amber Rain",
+    "seed": 955818743,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Cascade"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-21T17:34:59.799060+00:00"
   }
 ]
