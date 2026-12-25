@@ -1760,5 +1760,42 @@
       }
     ],
     "timestamp": "2026-12-24T15:31:24.371591+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261225_151724.mp4",
+    "youtube_id": "XjGFNbP0FvA",
+    "youtube_url": "https://youtu.be/XjGFNbP0FvA",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Reverie upon the Fading Light · Original Cinematic Piano",
+    "piece_title": "Reverie upon the Fading Light",
+    "seed": 446974559,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Dusk"
+      }
+    ],
+    "timestamp": "2026-12-25T15:33:18.030583+00:00"
   }
 ]
