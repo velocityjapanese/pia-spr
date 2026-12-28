@@ -1871,5 +1871,42 @@
       }
     ],
     "timestamp": "2026-12-27T15:07:00.605859+00:00"
+  },
+  {
+    "video_file": "PianoSpheric_15min_20261228_181513.mp4",
+    "youtube_id": "46fwrd_iJdY",
+    "youtube_url": "https://youtu.be/46fwrd_iJdY",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Piano | Cantilena upon the Snowfall · Original Cinematic Piano",
+    "piece_title": "Cantilena upon the Snowfall",
+    "seed": 1274318889,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-28T18:30:33.326537+00:00"
   }
 ]
